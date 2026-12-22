@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<head>
+    <!--heder-->
+    <title>
+        Home
+    </title>
+    <link rel="stylesheet" href="stylehome.css" />
+
+</head>
+<body>
+    <div class="header" >
+        <img class ="logo" src="image/logo_programing-removebg-preview.png" height="150">
+        <div class="header-link ">
+            <a href="#"> New Games</a>
+            <a href="#"> Store</a>
+            <a href="#"> News</a>
+            <a href="#"> Help</a>
+             
+        </div>
+    </div>
+ <br/><br/>
+ <div class="landing-page search">
+        <input placeholder="start typing"/>
+        <button class="btn" > Search</button>
+        
+    </div>
+     <br/><br/><br/><br/>
+     <!---->
+     <div class="catogries"><br/><br/> 
+        <span> Catogries:</span> <br/><br/>
+     <a href="#"> Action</a> 
+     <br/><br/>
+     <a href="#"> RPG</a> <br/><br/>
+     
+     <a href="#"> Adenture </a> 
+     <br/><br/>
+     <a href="#"> Strategy</a> <br/><br/>
+     
+     <a href="#"> Simulation</a> <br/><br/>
+     <a href="#"> Sport</a><br/> <br/>
+     <a href="#"> Puzzle</a><br/> 
+</div>
+<div class="pict">
+    <img src="image/driver.jpg"/>
+    
+    <button class="pict" > New Game</button>
+
+</div>
+     </div>
+     <br/><br/>
+     <br/><br/><br/><br/><br/><br/><br/><br/>
+ <br/><br/><br/><br/><br/><br/><br/>   <br/><br/><br/><br/><br/><br/>
+ <br/><br/><br/><br/><br/><br/><br/>
+     <button class="btn2">View All</button>
+  </div>
+ <div class="downlood">
+    <div class="trending-downlood" >
+        <div>
+    <button> Download</button>
+    <div>
+<img src="image/jeopardylabs.webp"/>
+
+    </div>
+        </div>
+        
+         <div>
+    <button> Download</button>
+    <div>
+<img src="image/driver.jpg"/>
+
+    </div>
+        </div>
+        <div>
+    <button> Download</button>
+    <div>
+<img src="image/ludu.webp"/>
+
+    </div>
+        </div>
+        <div>
+    <button> Download</button>
+    <div>
+<img src="image/og-image.webp"/>
+
+    </div> 
+        </div>
+        
+    </div>
+ </div>
+  <br/><br/><br/><br/><br/><br/>
+     <br/><br/><br/><br/><br/><br/><br/><br/>
+  <div class="igon"> 
+    <img src="image/انستجرام.webp"width="35"/>
+    <img src="image/تويتر.webp"width="35"/>
+    <img src="image/فيسبوك.webp"width="35"/>
+    <img src="image/واتس اب.webp"width="35"/>
+  </div>
+  <br/><br/>
+     <div  class="links">
+        <a href="#"> Usage Policy</a>
+        <a href="#"> Terms Of Use</a>
+        <a href="#"> About Us</a>
+        <a href="#"> Call Us</a>
+     </div>
+    
+
+ <br/><br/><br/>
+</body>
+
+<!--footer-->
+
+<footer class="footer">
+    
+    <div class="footer-link ">
+        <span>
+            let the word play
+             <img class ="logo-foter" src="image/logo_programing-removebg-preview.png" width="40" height="40">       
+        </span>
+    </div> 
+ </footer>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<head>
+<!--heder-->
+    <title>
+        Game Store
+    </title>
+    <link rel="stylesheet" href="style,css" />
+
+</head>
+<body>
+    <div class="header" >
+        <img class ="logo" src="image/logo_programing-removebg-preview.png" width="80" height="70">
+        <div class="header-link ">
+            <a href=" file:///C:/Users/Oppps!!!/Desktop/html1/first%20project/home " target="_blank"> Home</a>
+            <a href="#"> Our Shop</a>
+            <a href="#"> Contact</a>
+             <button onclick=" window.location.href='file:///C:/Users/Oppps!!!/Desktop/html1/first%20project/login'" class="btnsign" target="_blank"> Sign in</button>
+        </div>
+    </div>
+
+    <!--Landing page-->
+<div class="landing-page">
+<div class="landing-page-left" >
+        <span >     Welcome TO Logic </span>
+        <h1> Best Gaming Site Ever</h1>
+        <p >
+            LUGX Gaming is Free Bootstrop 5 html css Website you can downlood and playing games .pleas tell your frinds about this website.
+        </p>
+ <div class="landing-page search">
+        <input placeholder="start typing"/>
+        <button class="btn" > Search</button>
+        
+    </div>
+
+    </div>
+ <div  >
+      <img  class= "phot" src="image/ai-generated-8785419_1280.jpg"width="300" height="250">      
+        </div>
+    </div>
+   <!--Trending Games-->
+
+    <div class="trending-container">
+
+        <span> Trending Games</span>
+        <div class="trending-header">
+            <h1>Tranding Games</h1>
+            <button class="btn"> View All</button>
+       
+        </div>
+
+        <div  class="trending-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/Free-Games.jpeg" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                        <br/>
+                        <br/>
+                    <p> free game</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div>
+    
+    <div  class="trending-cards">
+              <div class="card-p">
+                    <img class="card-p-im" src="image/df.jpg" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                    <p> subway game</p>
+                    <h3> Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div>
+
+    <div  class="trending-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/mikko_happy_colorful_video_game.1.webp" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                    <p> Mako Happy</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div>
+
+    <div  class="trending-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/pop_games.jpg" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                        <br/>
+                    <p> POP</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a>
+                    <br/> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div>
+    </div>
+
+</div>
+</div>
+        
+    </div>
+        <br/>
+        <br/>
+<!--Most Played-->
+
+    <div>
+        <div class="most-header-played">
+<span> Top Games</span>
+         
+        </div>
+        <div class="most-header-played">
+            <h1>Most Games</h1>
+            <button  class="btn"> View All</button>
+       
+        </div>
+        <div >
+           <div  class="most-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/onlinegames.jpg" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                        <br/>
+                        <br/>
+                    <p> free game</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div> 
+    <div  class="most-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/OIP.webp" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                        <br/>
+                        <br/>
+                    <p> free game</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div> 
+    <div>
+           <div  class="most-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/og_image-0235b0fe01a7cbbdb475e459c467139fb9a948918b40f59f13d461cbd4b4ab76.jpg" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                        <br/>
+                        <br/>
+                    <p> free game</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div> 
+     <div  class="most-cards">
+                <div class="card-p">
+                    <img class="card-p-im" src="image/mikko_happy_colorful_video_game.1.webp" width="150"/>  
+                <div class="card-p-info">
+                    <div class="name">
+                        <br/>
+                        <br/>
+                    <p> free game</p>
+                    <h3>  Assasins creed</h3>
+
+                </div>
+                <a> 
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <img  src="image/png-transparent-e-commerce-online-shopping-ui-shopping-bag-buy-shop-basic-e-commerce-line-icon.png" width="20"/>
+                  
+    </div> 
+    </div> 
+        </div>
+</div>
+    </div>
+    </div>
+           </div>
+        </div>
+    </div>
+    </div>
+    <br/>
+   <br/>
+ <br/>
+ <br/>
+ <br/>
+ <br/><br/><br/><br/>
+ <br/>
+ 
+ <br/><br/><br/>
+ <br/><br/><br/><br/><br/><br/><br/>
+ <br/><br/><br/><br/><br/><br/><br/>
+ <br/><br/><br/><br/>
+
+ </div>
+ <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+        <button class="btn2">View All</button>
+  </div>
+  <br/><br/>
+ <div class="downlood">
+    <div class="trending-downlood" >
+        <div>
+    <button> Download</button>
+    <div>
+<img src="image/jeopardylabs.webp"/>
+
+    </div>
+        </div>
+        
+         <div>
+    <button> Download</button>
+    <div>
+<img src="image/driver.jpg"/>
+
+    </div>
+        </div>
+        <div>
+    <button> Download</button>
+    <div>
+<img src="image/ludu.webp"/>
+
+    </div>
+        </div>
+        <div>
+    <button> Download</button>
+    <div>
+<img src="image/og-image.webp"/>
+
+    </div> 
+        </div>
+        
+    </div>
+ </div>
+ </body>
+ 
+     <br/><br/><br/><br/><br/>
+ <br/><br/> <br/><br/><br/><br/><br/>
+
+  <div class="igon"> 
+    <img src="image/انستجرام.webp"width="35"/>
+    <img src="image/تويتر.webp"width="35"/>
+    <img src="image/فيسبوك.webp"width="35"/>
+    <img src="image/واتس اب.webp"width="35"/>
+  </div>
+  <br/>
+     <div  class="links">
+        <a href="#"> Usage Policy</a>
+        <a href="#"> Terms Of Use</a>
+        <a href="#"> About Us</a>
+        <a href="#"> Call Us</a>
+     </div>
+    
+ <br/><br/><br/><br/><br/>
+ 
+
+<!--footer-->
+
+<footer class="footer">
+    
+    <div class="footer-link ">
+        <span>
+            let the word play
+             <img class ="logo-foter" src="image/logo_programing-removebg-preview.png" width="40" height="40">       
+        </span>
+    </div> 
+ </footer>
+
+    
+
+  
